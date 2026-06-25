@@ -57,6 +57,20 @@ streamlit run app/streamlit_app.py
 
 ---
 
+## 📸 Project Screenshots
+
+### Home Page
+
+![Home1](screenshots/Home1.png)
+![Home2](screenshots/Home2.png)
+
+### Email Input
+
+![Input](screenshots/email_input.png)
+
+### Output
+
+![Output](screenshots/result.png)
 ## 👩‍💻 Author
 
 **S Sahana**
